@@ -1,5 +1,13 @@
 # dexto
 
+## 3.2.2
+
+### Patch Changes
+
+- ed3264a: Show versioned operations in apps services and let Project tasks request a specific delegated operation while preserving existing requests.
+- a1e445e: Recognize the optional exportRef field for versioned Project service requests in the CLI tool catalog.
+- 0600141: Find workspace teammates with `dexto messages find`, open a conversation with `dexto messages open`, and search joined channels with `dexto channels search`.
+
 ## 3.2.1
 
 ### Patch Changes
